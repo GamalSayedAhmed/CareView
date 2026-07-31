@@ -1,0 +1,10 @@
+[
+  {
+    "user": "My shoulder feels tight, especially after sleeping.",
+    "bot": "Based on your condition, I recommend:\n- cross-body adduction stretch: Increases posterior capsule flexibility, often limited in frozen shoulder\n- passive ROM exercises: Maintains joint capsule extensibility in stiff or painful shoulders\n- Codman\u2019s (pendulum) exercises: Uses gravity to promote gentle shoulder motion and pain relief\n\n**Reference:** *Therapeutic Exercise: Foundations and Techniques, Fifth Edition*"
+  },
+  {
+    "user": "Also, I had rotator cuff surgery last year.",
+    "bot": "Based on your condition, I recommend:\n- wand-assisted shoulder flexion: Used for active-assisted range work to improve shoulder mobility\n- Codman\u2019s (pendulum) exercises: Uses gravity to promote gentle shoulder motion and pain relief\n- passive ROM exercises: Maintains joint capsule extensibility in stiff or painful shoulders\n- cross-body adduction stretch: Increases posterior capsule flexibility, often limited in frozen shoulder\n\n**Reference:** *Therapeutic Exercise: Foundations and Techniques, Fifth Edition*"
+  }
+]

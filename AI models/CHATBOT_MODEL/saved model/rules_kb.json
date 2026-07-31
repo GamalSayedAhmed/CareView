@@ -1,0 +1,55 @@
+{
+  "rules": {
+    "rotator cuff": [
+      "pendulum swings",
+      "external rotation with resistance band",
+      "side-lying scapular protraction",
+      "isometric shoulder flexion and abduction"
+    ],
+    "impingement": [
+      "wall slides",
+      "scapular retraction exercises",
+      "scaption in external rotation",
+      "serratus anterior activation"
+    ],
+    "frozen shoulder": [
+      "passive ROM exercises",
+      "wand-assisted shoulder flexion",
+      "Codman\u2019s (pendulum) exercises",
+      "cross-body adduction stretch"
+    ],
+    "limited ROM": [
+      "cane-assisted ROM",
+      "towel stretches",
+      "table slides",
+      "supine passive shoulder elevation"
+    ],
+    "scapula instability": [
+      "scapular stabilization",
+      "serratus punches",
+      "closed-chain wall push-up plus",
+      "prone horizontal abduction"
+    ]
+  },
+  "kb": {
+    "pendulum swings": "Gravity-assisted shoulder mobility; reduces joint stiffness post-op",
+    "external rotation with resistance band": "Strengthens infraspinatus and teres minor; key for rotator cuff rehab",
+    "wall slides": "Improves scapular rhythm and shoulder elevation range",
+    "scapular retraction exercises": "Trains rhomboids and middle trapezius for posture and stability",
+    "wand-assisted shoulder flexion": "Used for active-assisted range work to improve shoulder mobility",
+    "serratus punches": "Enhances scapular protraction and prevents winging",
+    "passive ROM exercises": "Maintains joint capsule extensibility in stiff or painful shoulders",
+    "cane-assisted ROM": "Guided assistance for improving shoulder ROM post-injury",
+    "towel stretches": "Self-stretching using a towel to target internal rotation deficits",
+    "scapular stabilization": "Isometric and dynamic control for shoulder blade coordination",
+    "side-lying scapular protraction": "Targets serratus anterior to improve scapular stability",
+    "isometric shoulder flexion and abduction": "Builds strength without joint motion post-surgery",
+    "scaption in external rotation": "Safe ROM pattern that activates supraspinatus without impingement",
+    "Codman\u2019s (pendulum) exercises": "Uses gravity to promote gentle shoulder motion and pain relief",
+    "cross-body adduction stretch": "Increases posterior capsule flexibility, often limited in frozen shoulder",
+    "table slides": "Reduces friction to support active-assisted mobility",
+    "supine passive shoulder elevation": "Gravity-eliminated position to restore flexion early post-op",
+    "closed-chain wall push-up plus": "Dynamic scapular stability through protraction in functional position",
+    "prone horizontal abduction": "Recruits middle/lower trapezius and posterior deltoid for scapular control"
+  }
+}
